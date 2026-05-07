@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ArcticFlow - Danh mục sản phẩm</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#f9f9ff",
+                        "surface-dim": "#d8d9e2",
+                        "error-container": "#ffdad6",
+                        "background": "#f9f9ff",
+                        "on-primary": "#ffffff",
+                        "on-primary-fixed-variant": "#00458e",
+                        "surface-container": "#ecedf6",
+                        "surface-container-highest": "#e1e2eb",
+                        "on-tertiary-container": "#ffe3d6",
+                        "primary-fixed": "#d7e3ff",
+                        "secondary-container": "#dae4ee",
+                        "outline-variant": "#c1c6d5",
+                        "primary-fixed-dim": "#aac7ff",
+                        "on-surface-variant": "#414753",
+                        "on-secondary-fixed": "#131d24",
+                        "tertiary-container": "#af4900",
+                        "secondary-fixed": "#dae4ee",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed": "#341100",
+                        "inverse-primary": "#aac7ff",
+                        "on-primary-fixed": "#001b3e",
+                        "surface-container-lowest": "#ffffff",
+                        "outline": "#727784",
+                        "surface-container-low": "#f2f3fc",
+                        "on-surface": "#191c22",
+                        "tertiary-fixed-dim": "#ffb692",
+                        "primary": "#004e9f",
+                        "on-tertiary-fixed-variant": "#793000",
+                        "inverse-on-surface": "#eff0f9",
+                        "secondary-fixed-dim": "#bec8d1",
+                        "surface-variant": "#e1e2eb",
+                        "primary-container": "#0066cc",
+                        "surface-bright": "#f9f9ff",
+                        "tertiary": "#883700",
+                        "tertiary-fixed": "#ffdbcb",
+                        "on-secondary-fixed-variant": "#3e4850",
+                        "on-error": "#ffffff",
+                        "on-secondary-container": "#5c666e",
+                        "on-primary-container": "#dfe8ff",
+                        "secondary": "#566068",
+                        "on-background": "#191c22",
+                        "inverse-surface": "#2e3037",
+                        "surface-container-high": "#e6e8f1",
+                        "surface-tint": "#005cba",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "4px",
+                        "md": "24px",
+                        "container-max": "1280px",
+                        "sm": "16px",
+                        "xs": "8px",
+                        "lg": "40px",
+                        "xl": "80px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "h3": ["Inter"],
+                        "h1": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "h2": ["Inter"],
+                        "caption": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "h3": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "h1": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-sm": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "h2": ["36px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "caption": ["12px", { "lineHeight": "1.4", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-surface-container-lowest shadow-[0_4px_20px_rgba(0,102,204,0.08)] sticky top-0 z-50 w-full">
+<div class="flex justify-between items-center max-w-[1280px] mx-auto px-md py-sm w-full">
+<div class="flex items-center gap-lg">
+<a class="font-h2 text-h2 font-bold text-primary tracking-tight" href="#">ArcticFlow</a>
+<nav class="hidden md:flex gap-sm">
+<a class="text-primary border-b-2 border-primary pb-1 font-semibold" href="#">Air Conditioners</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200" href="#">Washing Machines</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200" href="#">Compare</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200" href="#">Support</a>
+</nav>
+</div>
+<div class="flex items-center gap-md">
+<div class="hidden md:flex items-center gap-sm">
+<button aria-label="Search" class="text-on-surface-variant hover:text-primary transition-colors duration-200 active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button aria-label="Cart" class="text-on-surface-variant hover:text-primary transition-colors duration-200 active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+</button>
+<button aria-label="Account" class="text-on-surface-variant hover:text-primary transition-colors duration-200 active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+<button class="bg-primary-container text-on-primary-container px-sm py-xs rounded-full font-label-sm hover:bg-primary hover:text-on-primary transition-colors duration-200 active:scale-95 transition-transform">
+                    Get Quote
+                </button>
+</div>
+</div>
+</header>
+<main class="flex-grow max-w-[1280px] mx-auto w-full px-md py-lg flex flex-col md:flex-row gap-gutter">
+<!-- Sidebar Filters -->
+<aside class="w-full md:w-64 flex-shrink-0 mb-lg md:mb-0">
+<div class="bg-surface-container-lowest p-sm rounded-lg border border-surface-variant shadow-[0_4px_20px_rgba(0,102,204,0.04)]">
+<h3 class="font-h3 text-h3 text-primary mb-sm">Filters</h3>
+<!-- Category Filter -->
+<div class="mb-sm pb-sm border-b border-surface-variant">
+<h4 class="font-label-sm text-label-sm text-on-surface-variant mb-xs">Category</h4>
+<div class="space-y-base">
+<label class="flex items-center gap-xs cursor-pointer">
+<input checked="" class="form-checkbox text-primary-container border-outline rounded focus:ring-primary-container" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">Air Conditioners</span>
+</label>
+<label class="flex items-center gap-xs cursor-pointer">
+<input class="form-checkbox text-primary-container border-outline rounded focus:ring-primary-container" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">Washing Machines</span>
+</label>
+</div>
+</div>
+<!-- Brand Filter -->
+<div class="mb-sm pb-sm border-b border-surface-variant">
+<h4 class="font-label-sm text-label-sm text-on-surface-variant mb-xs">Brand</h4>
+<div class="space-y-base">
+<label class="flex items-center gap-xs cursor-pointer">
+<input checked="" class="form-checkbox text-primary-container border-outline rounded focus:ring-primary-container" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">Arctic Pro</span>
+</label>
+<label class="flex items-center gap-xs cursor-pointer">
+<input class="form-checkbox text-primary-container border-outline rounded focus:ring-primary-container" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">Breeze King</span>
+</label>
+<label class="flex items-center gap-xs cursor-pointer">
+<input class="form-checkbox text-primary-container border-outline rounded focus:ring-primary-container" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">Frost Wave</span>
+</label>
+</div>
+</div>
+<!-- Capacity Filter -->
+<div class="mb-sm">
+<h4 class="font-label-sm text-label-sm text-on-surface-variant mb-xs">Capacity (BTU)</h4>
+<div class="space-y-base">
+<label class="flex items-center gap-xs cursor-pointer">
+<input class="form-checkbox text-primary-container border-outline rounded focus:ring-primary-container" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">9,000 BTU</span>
+</label>
+<label class="flex items-center gap-xs cursor-pointer">
+<input checked="" class="form-checkbox text-primary-container border-outline rounded focus:ring-primary-container" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">12,000 BTU</span>
+</label>
+<label class="flex items-center gap-xs cursor-pointer">
+<input class="form-checkbox text-primary-container border-outline rounded focus:ring-primary-container" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface">18,000 BTU</span>
+</label>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<div class="flex-grow">
+<!-- Breadcrumbs & Title -->
+<div class="mb-lg">
+<nav class="flex items-center gap-xs font-caption text-caption text-on-surface-variant mb-xs">
+<a class="hover:text-primary transition-colors" href="#">Home</a>
+<span class="material-symbols-outlined text-[16px]" data-icon="chevron_right">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="#">Products</a>
+<span class="material-symbols-outlined text-[16px]" data-icon="chevron_right">chevron_right</span>
+<span class="text-on-surface">Danh mục sản phẩm</span>
+</nav>
+<h1 class="font-h1 text-h1 text-primary">Danh mục sản phẩm</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-xs">Showing 24 high-performance cooling systems.</p>
+</div>
+<!-- Product Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-md">
+<!-- Product Card 1 -->
+<div class="bg-surface-container-lowest border border-surface-variant rounded-lg overflow-hidden hover:shadow-[0_4px_20px_rgba(0,102,204,0.08)] transition-shadow duration-300 flex flex-col group relative">
+<div class="absolute top-sm right-sm z-10 bg-surface-container-lowest border border-outline-variant px-xs py-base rounded text-primary font-label-sm text-label-sm font-bold flex items-center gap-base">
+<span class="material-symbols-outlined text-[16px]" data-icon="bolt">bolt</span>
+                        A+++
+                    </div>
+<div class="aspect-square bg-surface-container-low relative overflow-hidden">
+<img alt="Arctic Pro 12k" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500" data-alt="A sleek, modern wall-mounted air conditioning unit shown in a bright, minimalist setting. The appliance features clean, crisp lines, a pure white casing, and subtle blue LED indicator lights. Soft, cool lighting enhances the high-tech, professional aesthetic, reflecting a clean air, engineered environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBe_Tobf2Xh_ZqtzdvP5kJB4SafYwv4uYE8Gob90POeTBjFTKRQUzzWpu8o4XZ0Ei0NXGTmrU9jimRzKw_6fy4X5075HHvBeDXbCoUhnkxjGZuVHQ0y_pZbFOU6pKaQucZmqp7rTzTPkAuz7AhZutzQKqOHNcheVQC4nv-MiZNSVbDv6ZfdbJyOtPIgjZIqM20MHLo91fZmXMSsFjJ1bsxhTvTCrlwvYQk4FZENyrhyO-DakH8WgjDz1mzWPgPWJTyV0EYnlswoaGQ"/>
+</div>
+<div class="p-sm flex flex-col flex-grow">
+<span class="font-caption text-caption text-on-surface-variant uppercase tracking-wider mb-base">Arctic Pro</span>
+<h3 class="font-h3 text-h3 text-on-surface mb-xs">AeroChill 12,000 BTU Inverter</h3>
+<div class="flex items-center gap-sm mb-sm mt-auto">
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container px-xs py-base rounded">Inverter Tech</span>
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container px-xs py-base rounded">Smart Wi-Fi</span>
+</div>
+<div class="flex justify-between items-end mt-auto pt-sm border-t border-surface-variant">
+<div>
+<p class="font-caption text-caption text-on-surface-variant line-through">$899</p>
+<p class="font-h2 text-[24px] font-bold text-primary">$749</p>
+</div>
+<button class="bg-surface-container text-primary font-label-sm text-label-sm px-sm py-xs rounded hover:bg-primary hover:text-on-primary transition-colors duration-200">
+                                View Detail
+                            </button>
+</div>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="bg-surface-container-lowest border border-surface-variant rounded-lg overflow-hidden hover:shadow-[0_4px_20px_rgba(0,102,204,0.08)] transition-shadow duration-300 flex flex-col group relative">
+<div class="absolute top-sm right-sm z-10 bg-surface-container-lowest border border-outline-variant px-xs py-base rounded text-primary font-label-sm text-label-sm font-bold flex items-center gap-base">
+<span class="material-symbols-outlined text-[16px]" data-icon="bolt">bolt</span>
+                        A++
+                    </div>
+<div class="aspect-square bg-surface-container-low relative overflow-hidden">
+<img alt="Breeze King 18k" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500" data-alt="A premium split-system air conditioner unit displayed on a clean, light grey background. The design is highly technical and modern, with sharp angles and a smooth white finish. Ambient studio lighting casts very soft shadows, emphasizing the product's cooling efficiency and minimalist, corporate aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtKhetnNcvpPBHsTrVyvGSoy8cTN1YAigxRNTQayLFvgs5_pu7r4ev15033x8uDh56mA7U-BH28sl4dRGdQYy-WJlKya4m0ELf5UHKaa7BSdPLu58HFCCoVl4wjZTX-07Z4yH7pkcvOQjm0VfxNQhYCx_3Xgsy20G2V1EpvSQ2w4qfpVPWbqxkCk5YXR1X87BgptDHzhvg4r4AFG73hKwfPAN3KUGp_LVzr-Y48V5qgei1Pn518zxgt0yPYM3HHtUtcv4LHn3Ks_o"/>
+</div>
+<div class="p-sm flex flex-col flex-grow">
+<span class="font-caption text-caption text-on-surface-variant uppercase tracking-wider mb-base">Breeze King</span>
+<h3 class="font-h3 text-h3 text-on-surface mb-xs">PolarMax 18,000 BTU</h3>
+<div class="flex items-center gap-sm mb-sm mt-auto">
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container px-xs py-base rounded">Rapid Cool</span>
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container px-xs py-base rounded">Eco Mode</span>
+</div>
+<div class="flex justify-between items-end mt-auto pt-sm border-t border-surface-variant">
+<div>
+<p class="font-h2 text-[24px] font-bold text-primary">$1,199</p>
+</div>
+<button class="bg-surface-container text-primary font-label-sm text-label-sm px-sm py-xs rounded hover:bg-primary hover:text-on-primary transition-colors duration-200">
+                                View Detail
+                            </button>
+</div>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="bg-surface-container-lowest border border-surface-variant rounded-lg overflow-hidden hover:shadow-[0_4px_20px_rgba(0,102,204,0.08)] transition-shadow duration-300 flex flex-col group relative">
+<div class="absolute top-sm right-sm z-10 bg-surface-container-lowest border border-outline-variant px-xs py-base rounded text-primary font-label-sm text-label-sm font-bold flex items-center gap-base">
+<span class="material-symbols-outlined text-[16px]" data-icon="bolt">bolt</span>
+                        A+++
+                    </div>
+<div class="aspect-square bg-surface-container-low relative overflow-hidden">
+<img alt="Frost Wave Compact" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500" data-alt="A compact window air conditioning unit rendered in a pristine, bright studio environment. The unit features precise geometric grilles and a digital control panel, bathed in crisp white lighting that highlights its pure white surface and engineering precision. The scene feels refreshing and uncluttered." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmzt_uR_CvWte4oIRpItOuu2EYhkNbqOs7OoojBv1w-J6lOtK0no1KauelYcRIYU61cpYc5VtB-Z_oDRgWcen6H5PHZknI-Qtdjo6mJ3d3dCKQ5hPv3nh3-BP5TYZmxwqxUrQoIWSX-NVIcCNTLkada82TxEGJlk5m7GdctI3IKJJy1p9K5HjxK86rfJgOMnXpebi8L7V2c-GqJdJXRR5QNF0yMJliWKEzx5dPVP_Ma2QkabK0jGtxDOwT0IDYeWcz-ILi2QDmVy0"/>
+</div>
+<div class="p-sm flex flex-col flex-grow">
+<span class="font-caption text-caption text-on-surface-variant uppercase tracking-wider mb-base">Frost Wave</span>
+<h3 class="font-h3 text-h3 text-on-surface mb-xs">CompactCool 9,000 BTU</h3>
+<div class="flex items-center gap-sm mb-sm mt-auto">
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container px-xs py-base rounded">Ultra Quiet</span>
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container px-xs py-base rounded">HEPA Filter</span>
+</div>
+<div class="flex justify-between items-end mt-auto pt-sm border-t border-surface-variant">
+<div>
+<p class="font-h2 text-[24px] font-bold text-primary">$549</p>
+</div>
+<button class="bg-surface-container text-primary font-label-sm text-label-sm px-sm py-xs rounded hover:bg-primary hover:text-on-primary transition-colors duration-200">
+                                View Detail
+                            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="flex justify-center items-center gap-sm mt-xl">
+<button class="p-xs text-on-surface-variant hover:text-primary transition-colors" disabled="">
+<span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="w-8 h-8 rounded bg-primary text-on-primary font-label-sm text-label-sm flex items-center justify-center">1</button>
+<button class="w-8 h-8 rounded bg-surface-container-lowest text-on-surface-variant hover:text-primary hover:bg-surface-container font-label-sm text-label-sm flex items-center justify-center transition-colors">2</button>
+<button class="w-8 h-8 rounded bg-surface-container-lowest text-on-surface-variant hover:text-primary hover:bg-surface-container font-label-sm text-label-sm flex items-center justify-center transition-colors">3</button>
+<span class="text-on-surface-variant">...</span>
+<button class="w-8 h-8 rounded bg-surface-container-lowest text-on-surface-variant hover:text-primary hover:bg-surface-container font-label-sm text-label-sm flex items-center justify-center transition-colors">8</button>
+<button class="p-xs text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container w-full mt-xl">
+<div class="max-w-[1280px] mx-auto px-md py-lg flex flex-col md:flex-row justify-between items-start gap-lg">
+<div>
+<a class="font-h3 text-h3 font-bold text-primary block mb-sm" href="#">ArcticFlow</a>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm">
+                    © 2024 ArcticFlow Engineering. Technical Precision in Every Detail.
+                </p>
+</div>
+<div class="flex flex-wrap gap-md md:gap-lg">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary underline decoration-2 underline-offset-4 transition-all duration-300" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary underline decoration-2 underline-offset-4 transition-all duration-300" href="#">Terms of Service</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary underline decoration-2 underline-offset-4 transition-all duration-300" href="#">Installation Services</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary underline decoration-2 underline-offset-4 transition-all duration-300" href="#">Energy Ratings</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary underline decoration-2 underline-offset-4 transition-all duration-300" href="#">Sitemap</a>
+</div>
+</div>
+</footer>
+</body></html>

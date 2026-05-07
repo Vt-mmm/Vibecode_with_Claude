@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ElectroTech - Chuyên gia điện máy &amp; công nghệ</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "secondary-fixed": "#ffe177",
+                "tertiary": "#b90e16",
+                "on-primary-container": "#fefcff",
+                "error": "#ba1a1a",
+                "tertiary-fixed": "#ffdad6",
+                "on-secondary-container": "#6f5c00",
+                "error-container": "#ffdad6",
+                "surface-container-low": "#f2f4f7",
+                "tertiary-container": "#dd2f2c",
+                "on-tertiary": "#ffffff",
+                "on-background": "#191c1e",
+                "on-secondary-fixed": "#231b00",
+                "on-error": "#ffffff",
+                "surface-container": "#eceef1",
+                "surface": "#f7f9fc",
+                "on-secondary": "#ffffff",
+                "primary-fixed": "#d5e3ff",
+                "primary-fixed-dim": "#a7c8ff",
+                "on-tertiary-container": "#fffbff",
+                "surface-container-lowest": "#ffffff",
+                "tertiary-fixed-dim": "#ffb4ab",
+                "outline": "#717784",
+                "on-error-container": "#93000a",
+                "surface-dim": "#d8dadd",
+                "secondary": "#715d00",
+                "on-primary": "#ffffff",
+                "surface-bright": "#f7f9fc",
+                "surface-tint": "#005eb3",
+                "inverse-primary": "#a7c8ff",
+                "outline-variant": "#c1c6d5",
+                "surface-container-highest": "#e0e3e6",
+                "background": "#f7f9fc",
+                "secondary-container": "#fed400",
+                "on-secondary-fixed-variant": "#554500",
+                "surface-container-high": "#e6e8eb",
+                "on-primary-fixed-variant": "#004689",
+                "primary-container": "#0674d9",
+                "primary": "#005cae",
+                "on-primary-fixed": "#001b3c",
+                "on-tertiary-fixed": "#410002",
+                "on-tertiary-fixed-variant": "#93000c",
+                "on-surface-variant": "#414753",
+                "secondary-fixed-dim": "#ebc300",
+                "inverse-surface": "#2d3133",
+                "on-surface": "#191c1e",
+                "surface-variant": "#e0e3e6",
+                "inverse-on-surface": "#eff1f4"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+        },
+        "spacing": {
+                "gutter": "16px",
+                "margin-desktop": "24px",
+                "stack-lg": "32px",
+                "stack-sm": "8px",
+                "stack-xs": "4px",
+                "container-max": "1200px",
+                "stack-md": "16px",
+                "unit": "4px",
+                "margin-mobile": "12px"
+        },
+        "fontFamily": {
+                "headline-lg": [
+                        "Inter"
+                ],
+                "body-md": [
+                        "Inter"
+                ],
+                "price-lg": [
+                        "Inter"
+                ],
+                "display-lg": [
+                        "Inter"
+                ],
+                "label-bold": [
+                        "Inter"
+                ],
+                "headline-md": [
+                        "Inter"
+                ],
+                "body-lg": [
+                        "Inter"
+                ]
+        },
+        "fontSize": {
+                "headline-lg": [
+                        "24px",
+                        {
+                                "lineHeight": "32px",
+                                "fontWeight": "700"
+                        }
+                ],
+                "body-md": [
+                        "14px",
+                        {
+                                "lineHeight": "20px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "price-lg": [
+                        "22px",
+                        {
+                                "lineHeight": "28px",
+                                "fontWeight": "700"
+                        }
+                ],
+                "display-lg": [
+                        "40px",
+                        {
+                                "lineHeight": "48px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "label-bold": [
+                        "12px",
+                        {
+                                "lineHeight": "16px",
+                                "fontWeight": "700"
+                        }
+                ],
+                "headline-md": [
+                        "20px",
+                        {
+                                "lineHeight": "28px",
+                                "fontWeight": "600"
+                        }
+                ],
+                "body-lg": [
+                        "16px",
+                        {
+                                "lineHeight": "24px",
+                                "fontWeight": "400"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased">
+<!-- TopNavBar Component -->
+<header class="bg-primary shadow-sm sticky top-0 z-50 w-full border-b border-outline-variant">
+<div class="flex justify-between items-center w-full px-gutter max-w-container-max mx-auto h-20">
+<div class="flex items-center gap-margin-desktop">
+<a class="font-display-lg text-display-lg font-black text-secondary-fixed" href="#">ElectroTech</a>
+<!-- Category Menu Toggle -->
+<button class="hidden md:flex items-center gap-stack-xs text-on-primary font-label-bold text-label-bold hover:bg-primary-container hover:text-on-primary-container transition-colors py-2 px-3 rounded-DEFAULT">
+<span class="material-symbols-outlined">menu</span>
+    Danh mục
+</button>
+</div>
+<!-- Search Bar -->
+<div class="flex-1 max-w-[500px] mx-margin-desktop hidden md:block">
+<div class="relative w-full">
+<input class="w-full h-10 pl-4 pr-10 rounded-full border-none focus:ring-2 focus:ring-secondary-fixed text-body-md font-body-md text-on-surface" placeholder="Bạn tìm gì hôm nay?" type="text"/>
+<button class="absolute right-3 top-1/2 -translate-y-1/2 text-primary">
+<span class="material-symbols-outlined">search</span>
+</button>
+</div>
+</div>
+<nav class="hidden lg:flex gap-stack-md items-center">
+<a class="text-on-primary opacity-90 font-label-bold text-label-bold hover:bg-primary-container hover:text-on-primary-container transition-colors py-2 px-3 rounded-DEFAULT" href="#">Flash Sale</a>
+<a class="text-on-primary opacity-90 font-label-bold text-label-bold hover:bg-primary-container hover:text-on-primary-container transition-colors py-2 px-3 rounded-DEFAULT" href="#">Tìm siêu thị</a>
+<a class="text-on-primary opacity-90 font-label-bold text-label-bold hover:bg-primary-container hover:text-on-primary-container transition-colors py-2 px-3 rounded-DEFAULT" href="#">Tra cứu đơn</a>
+<a class="text-secondary-fixed font-bold border-b-2 border-secondary-fixed pb-1 font-label-bold text-label-bold hover:bg-primary-container hover:text-on-primary-container transition-colors" href="#">Khuyến mãi</a>
+</nav>
+<div class="flex items-center gap-stack-md">
+<button aria-label="shopping_cart" class="text-on-primary hover:bg-primary-container hover:text-on-primary-container transition-colors p-2 rounded-full active:opacity-80 transition-all scale-95 relative">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="absolute top-0 right-0 bg-secondary-fixed text-on-secondary-fixed text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center">2</span>
+</button>
+<button aria-label="account_circle" class="text-on-primary hover:bg-primary-container hover:text-on-primary-container transition-colors p-2 rounded-full active:opacity-80 transition-all scale-95">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Layout with Sidebar and Content -->
+<div class="max-w-container-max mx-auto px-gutter py-stack-md flex gap-gutter">
+<!-- SideNavBar Component (Hidden on mobile) -->
+<aside class="hidden lg:flex flex-col gap-stack-sm p-4 h-full w-72 left-0 bg-surface border-r border-outline-variant shrink-0">
+<div class="mb-stack-sm">
+<h2 class="font-headline-md text-headline-md text-primary">Danh mục sản phẩm</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Khám phá theo ngành hàng</p>
+</div>
+<nav class="flex flex-col gap-unit">
+<a class="flex items-center gap-stack-sm p-2 bg-primary-container text-on-primary-container rounded-lg font-bold hover:bg-surface-container-highest transition-all duration-200 hover:translate-x-1 font-label-bold text-label-bold" href="#">
+<span class="material-symbols-outlined">smartphone</span>
+                Điện thoại &amp; Tablet
+            </a>
+<a class="flex items-center gap-stack-sm p-2 text-on-surface-variant hover:bg-surface-container-high rounded-lg hover:bg-surface-container-highest transition-all duration-200 hover:translate-x-1 font-label-bold text-label-bold" href="#">
+<span class="material-symbols-outlined">laptop</span>
+                Laptop &amp; PC
+            </a>
+<a class="flex items-center gap-stack-sm p-2 text-on-surface-variant hover:bg-surface-container-high rounded-lg hover:bg-surface-container-highest transition-all duration-200 hover:translate-x-1 font-label-bold text-label-bold" href="#">
+<span class="material-symbols-outlined">tv</span>
+                Tivi
+            </a>
+<a class="flex items-center gap-stack-sm p-2 text-on-surface-variant hover:bg-surface-container-high rounded-lg hover:bg-surface-container-highest transition-all duration-200 hover:translate-x-1 font-label-bold text-label-bold" href="#">
+<span class="material-symbols-outlined">kitchen</span>
+                Tủ lạnh
+            </a>
+<a class="flex items-center gap-stack-sm p-2 text-on-surface-variant hover:bg-surface-container-high rounded-lg hover:bg-surface-container-highest transition-all duration-200 hover:translate-x-1 font-label-bold text-label-bold" href="#">
+<span class="material-symbols-outlined">ac_unit</span>
+                Máy lạnh
+            </a>
+<a class="flex items-center gap-stack-sm p-2 text-on-surface-variant hover:bg-surface-container-high rounded-lg hover:bg-surface-container-highest transition-all duration-200 hover:translate-x-1 font-label-bold text-label-bold" href="#">
+<span class="material-symbols-outlined">cooking</span>
+                Đồ gia dụng
+            </a>
+</nav>
+<button class="mt-auto bg-primary text-on-primary font-label-bold text-label-bold py-2 px-4 rounded-DEFAULT hover:bg-primary-container transition-colors">Xem tất cả ưu đãi</button>
+</aside>
+<main class="flex-1 w-full flex flex-col gap-stack-lg">
+<!-- Banner Carousel Section -->
+<section class="w-full relative rounded-xl overflow-hidden bg-surface-container h-[200px] md:h-[300px]">
+<div class="absolute inset-0 bg-tertiary flex items-center justify-center p-8">
+<div class="text-center text-on-tertiary">
+<h2 class="font-display-lg text-display-lg font-black uppercase mb-2">Khuyến mãi hot</h2>
+<p class="font-headline-lg text-headline-lg text-secondary-fixed mb-4">Giá sốc giảm đến 50%</p>
+<button class="bg-secondary-fixed text-on-secondary-fixed font-label-bold px-6 py-2 rounded-full hover:bg-secondary-container transition-colors">Mua ngay</button>
+</div>
+</div>
+<!-- Carousel controls -->
+<button class="absolute left-4 top-1/2 -translate-y-1/2 bg-surface/50 text-on-surface p-2 rounded-full hover:bg-surface transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="absolute right-4 top-1/2 -translate-y-1/2 bg-surface/50 text-on-surface p-2 rounded-full hover:bg-surface transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+<div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2">
+<div class="w-2 h-2 rounded-full bg-secondary-fixed"></div>
+<div class="w-2 h-2 rounded-full bg-surface/50"></div>
+<div class="w-2 h-2 rounded-full bg-surface/50"></div>
+</div>
+</section>
+<!-- Product Highlight Section -->
+<section class="bg-surface-container-lowest p-margin-desktop rounded-xl border border-outline-variant/30">
+<div class="flex justify-between items-center mb-stack-md">
+<h2 class="font-headline-lg text-headline-lg text-on-surface uppercase text-tertiary">Giờ vàng giá sốc</h2>
+<a class="font-body-md text-primary hover:underline flex items-center" href="#">Xem tất cả <span class="material-symbols-outlined text-sm">chevron_right</span></a>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter">
+<!-- Product Card 1 -->
+<div class="border border-outline-variant/50 rounded-lg p-2 hover:shadow-lg transition-shadow bg-surface-container-lowest relative group">
+<div class="absolute top-2 left-2 bg-tertiary text-on-tertiary font-label-bold text-[10px] px-2 py-1 rounded-sm z-10">-20%</div>
+<div class="aspect-square bg-surface-container-low rounded-DEFAULT mb-2 overflow-hidden flex items-center justify-center p-4">
+<span class="material-symbols-outlined text-[64px] text-primary/30">ac_unit</span>
+</div>
+<h3 class="font-body-md text-body-md text-on-surface line-clamp-2 mb-1 group-hover:text-primary transition-colors">Máy lạnh Inverter 1 HP Cao cấp Tiết kiệm điện</h3>
+<div class="font-price-lg text-price-lg text-tertiary mb-1">8.990.000₫</div>
+<div class="font-body-md text-xs text-outline line-through mb-2">11.290.000₫</div>
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs">4.8 (124)</span>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="border border-outline-variant/50 rounded-lg p-2 hover:shadow-lg transition-shadow bg-surface-container-lowest relative group">
+<div class="absolute top-2 left-2 bg-tertiary text-on-tertiary font-label-bold text-[10px] px-2 py-1 rounded-sm z-10">-15%</div>
+<div class="aspect-square bg-surface-container-low rounded-DEFAULT mb-2 overflow-hidden flex items-center justify-center p-4">
+<span class="material-symbols-outlined text-[64px] text-primary/30">kitchen</span>
+</div>
+<h3 class="font-body-md text-body-md text-on-surface line-clamp-2 mb-1 group-hover:text-primary transition-colors">Tủ lạnh Inverter 208 lít Kháng khuẩn khử mùi</h3>
+<div class="font-price-lg text-price-lg text-tertiary mb-1">5.490.000₫</div>
+<div class="font-body-md text-xs text-outline line-through mb-2">6.490.000₫</div>
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs">4.5 (89)</span>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="border border-outline-variant/50 rounded-lg p-2 hover:shadow-lg transition-shadow bg-surface-container-lowest relative group hidden md:block">
+<div class="absolute top-2 left-2 bg-tertiary text-on-tertiary font-label-bold text-[10px] px-2 py-1 rounded-sm z-10">-30%</div>
+<div class="aspect-square bg-surface-container-low rounded-DEFAULT mb-2 overflow-hidden flex items-center justify-center p-4">
+<span class="material-symbols-outlined text-[64px] text-primary/30">tv</span>
+</div>
+<h3 class="font-body-md text-body-md text-on-surface line-clamp-2 mb-1 group-hover:text-primary transition-colors">Smart Tivi 4K 55 inch Tràn viền Mới 2024</h3>
+<div class="font-price-lg text-price-lg text-tertiary mb-1">9.990.000₫</div>
+<div class="font-body-md text-xs text-outline line-through mb-2">14.290.000₫</div>
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs">4.9 (210)</span>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="border border-outline-variant/50 rounded-lg p-2 hover:shadow-lg transition-shadow bg-surface-container-lowest relative group hidden md:block">
+<div class="aspect-square bg-surface-container-low rounded-DEFAULT mb-2 overflow-hidden flex items-center justify-center p-4">
+<span class="material-symbols-outlined text-[64px] text-primary/30">laptop</span>
+</div>
+<h3 class="font-body-md text-body-md text-on-surface line-clamp-2 mb-1 group-hover:text-primary transition-colors">Laptop Gaming 15.6" 144Hz RTX 4050</h3>
+<div class="font-price-lg text-price-lg text-tertiary mb-1">22.490.000₫</div>
+<div class="font-body-md text-xs text-outline line-through mb-2 opacity-0">0₫</div>
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-xs">4.7 (56)</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Categories / Benefits (Bento Layout) -->
+<section class="bg-surface-container-low rounded-xl p-margin-desktop">
+<div class="text-center mb-stack-lg">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Ưu điểm nổi bật</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-stack-xs">Cam kết chất lượng và dịch vụ hàng đầu.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Benefit 1 -->
+<div class="bg-surface-container-lowest p-margin-desktop rounded-lg shadow-sm flex flex-col items-start gap-stack-sm border border-outline-variant/30 hover:border-primary/50 transition-colors">
+<div class="bg-secondary-container p-stack-xs rounded-full text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Tiết kiệm điện A+++</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Giảm thiểu chi phí vận hành với các thiết bị đạt chuẩn năng lượng cao nhất, thiết kế vì sự bền vững.</p>
+</div>
+<!-- Benefit 2 -->
+<div class="bg-surface-container-lowest p-margin-desktop rounded-lg shadow-sm flex flex-col items-start gap-stack-sm border border-outline-variant/30 hover:border-primary/50 transition-colors">
+<div class="bg-secondary-container p-stack-xs rounded-full text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">build</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Lắp đặt chuyên nghiệp</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Thực hiện bởi đội ngũ kỹ thuật viên được chứng nhận, đảm bảo thiết lập tối ưu và hoạt động ngay lập tức.</p>
+</div>
+<!-- Benefit 3 -->
+<div class="bg-surface-container-lowest p-margin-desktop rounded-lg shadow-sm flex flex-col items-start gap-stack-sm border border-outline-variant/30 hover:border-primary/50 transition-colors">
+<div class="bg-secondary-container p-stack-xs rounded-full text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Bảo hành 10 năm</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Đảm bảo độ tin cậy lâu dài. Chế độ bảo hành mở rộng phản ánh chất lượng bền bỉ của kỹ thuật của chúng tôi.</p>
+</div>
+</div>
+</section>
+</main>
+</div>
+<!-- Footer Component -->
+<footer class="bg-surface-container-lowest w-full border-t border-outline-variant mt-stack-lg">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter py-stack-lg px-gutter max-w-container-max mx-auto font-body-md text-body-md text-on-surface">
+<div class="flex flex-col gap-stack-sm">
+<span class="font-headline-lg text-headline-lg text-primary">ElectroTech</span>
+<p>© 2024 ElectroTech Retail. High-quality electronics since 1995.</p>
+</div>
+<div class="flex flex-col gap-stack-sm">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-bold text-label-bold opacity-80 hover:opacity-100 transition-opacity" href="#">Trung tâm hỗ trợ</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-bold text-label-bold opacity-80 hover:opacity-100 transition-opacity" href="#">Chính sách bảo hành</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-bold text-label-bold opacity-80 hover:opacity-100 transition-opacity" href="#">Đổi trả 7 ngày</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-bold text-label-bold opacity-80 hover:opacity-100 transition-opacity" href="#">Phương thức thanh toán</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-bold text-label-bold opacity-80 hover:opacity-100 transition-opacity" href="#">Tuyển dụng</a>
+</div>
+</div>
+</footer>
+</body></html>

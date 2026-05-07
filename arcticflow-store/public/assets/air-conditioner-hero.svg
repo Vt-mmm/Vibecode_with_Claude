@@ -1,0 +1,127 @@
+<svg width="1600" height="1100" viewBox="0 0 1600 1100" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Modern air conditioner website asset</title>
+  <desc id="desc">A clean wall-mounted air conditioner illustration with cool airflow accents on a transparent canvas.</desc>
+  <defs>
+    <linearGradient id="casing" x1="415" y1="225" x2="1110" y2="665" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.42" stop-color="#F7FBFF"/>
+      <stop offset="1" stop-color="#DDEBFA"/>
+    </linearGradient>
+    <linearGradient id="casingSide" x1="1203" y1="265" x2="1296" y2="578" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7FBFF"/>
+      <stop offset="1" stop-color="#C8DAEA"/>
+    </linearGradient>
+    <linearGradient id="frontPanel" x1="373" y1="311" x2="1225" y2="414" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#F4FAFF"/>
+      <stop offset="1" stop-color="#E5F0FA"/>
+    </linearGradient>
+    <linearGradient id="vent" x1="420" y1="526" x2="1185" y2="607" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E7F1FA"/>
+      <stop offset="0.56" stop-color="#C8DCEC"/>
+      <stop offset="1" stop-color="#AFC6D9"/>
+    </linearGradient>
+    <linearGradient id="ventDark" x1="435" y1="570" x2="1170" y2="640" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4E6C83"/>
+      <stop offset="1" stop-color="#253E52"/>
+    </linearGradient>
+    <linearGradient id="blueAccent" x1="477" y1="354" x2="1110" y2="378" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4FD3FF"/>
+      <stop offset="0.48" stop-color="#0077D9"/>
+      <stop offset="1" stop-color="#004E9F"/>
+    </linearGradient>
+    <linearGradient id="airflow" x1="245" y1="655" x2="1190" y2="915" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#AEEBFF" stop-opacity="0"/>
+      <stop offset="0.28" stop-color="#68D7FF" stop-opacity="0.86"/>
+      <stop offset="0.7" stop-color="#0077D9" stop-opacity="0.56"/>
+      <stop offset="1" stop-color="#004E9F" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(781 546) rotate(90) scale(463 732)">
+      <stop stop-color="#DDF6FF" stop-opacity="0.95"/>
+      <stop offset="0.52" stop-color="#9BDBFF" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softShadow" x="184" y="184" width="1232" height="572" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="30"/>
+      <feGaussianBlur stdDeviation="34"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.004 0 0 0 0 0.204 0 0 0 0 0.373 0 0 0 0.18 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="dropShadow"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="dropShadow" result="shape"/>
+    </filter>
+    <filter id="coolGlow" x="109" y="578" width="1237" height="422" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <filter id="tinyGlow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <clipPath id="bodyClip">
+      <rect x="310" y="218" width="980" height="390" rx="78"/>
+    </clipPath>
+  </defs>
+
+  <g opacity="0.96">
+    <ellipse cx="781" cy="573" rx="675" ry="420" fill="url(#aura)"/>
+    <circle cx="333" cy="327" r="64" fill="#EAF8FF" opacity="0.72"/>
+    <circle cx="1292" cy="412" r="42" fill="#DDF3FF" opacity="0.58"/>
+    <circle cx="1218" cy="813" r="28" fill="#C7EEFF" opacity="0.56"/>
+  </g>
+
+  <g filter="url(#coolGlow)" opacity="0.72">
+    <path d="M261 688C383 645 454 694 558 740C673 791 789 805 935 749C1044 707 1139 724 1215 771" stroke="url(#airflow)" stroke-width="18" stroke-linecap="round"/>
+    <path d="M325 776C446 731 542 770 648 815C770 867 889 861 998 813C1088 774 1155 796 1233 855" stroke="url(#airflow)" stroke-width="15" stroke-linecap="round"/>
+    <path d="M206 846C355 794 466 844 592 891C742 947 886 919 1011 870C1100 835 1185 865 1281 925" stroke="url(#airflow)" stroke-width="13" stroke-linecap="round"/>
+  </g>
+
+  <g filter="url(#softShadow)">
+    <path d="M344 307C344 258.399 383.399 219 432 219H1202C1250.6 219 1290 258.399 1290 307V520C1290 568.601 1250.6 608 1202 608H432C383.399 608 344 568.601 344 520V307Z" fill="url(#casing)"/>
+    <path d="M1207 227C1253.77 229.636 1290 268.01 1290 315V513C1290 562.706 1249.71 603 1200 603H1152C1199.15 587.633 1227 550.791 1227 501V325C1227 282.944 1218.97 249.412 1207 227Z" fill="url(#casingSide)" opacity="0.82"/>
+    <path d="M432 219H1202C1250.6 219 1290 258.399 1290 307V326H344V307C344 258.399 383.399 219 432 219Z" fill="#FFFFFF" opacity="0.52"/>
+    <rect x="386" y="295" width="817" height="152" rx="47" fill="url(#frontPanel)"/>
+    <path d="M405 359C405 334.699 424.699 315 449 315H1166C1181.46 315 1194 327.536 1194 343C1194 358.464 1181.46 371 1166 371H405V359Z" fill="#FFFFFF" opacity="0.68"/>
+    <path d="M469 371H1114" stroke="url(#blueAccent)" stroke-width="12" stroke-linecap="round" opacity="0.92"/>
+    <path d="M489 398H728" stroke="#C1D4E5" stroke-width="8" stroke-linecap="round" opacity="0.9"/>
+    <path d="M765 398H982" stroke="#D3E2EF" stroke-width="8" stroke-linecap="round" opacity="0.7"/>
+    <rect x="1052" y="386" width="74" height="22" rx="11" fill="#D9E9F7"/>
+    <circle cx="1154" cy="397" r="12" fill="#39C4F2"/>
+    <circle cx="1154" cy="397" r="4" fill="#FFFFFF"/>
+    <path d="M383 501C387.233 480.521 405.534 466 426.447 466H1197.41C1218.29 466 1236.58 480.479 1240.85 500.921L1253 559H371L383 501Z" fill="url(#vent)"/>
+    <path d="M398 539H1226L1214 586C1209.54 603.447 1193.81 615.65 1175.8 615.65H449.198C431.188 615.65 415.455 603.447 410.995 586L398 539Z" fill="url(#ventDark)"/>
+    <path d="M449 545C519 575 579 590 643 592C767 596 858 551 966 551C1046 551 1103 570 1182 596" stroke="#E9F7FF" stroke-width="11" stroke-linecap="round" opacity="0.35"/>
+    <g opacity="0.62">
+      <path d="M474 547L509 610" stroke="#88A4BB" stroke-width="7" stroke-linecap="round"/>
+      <path d="M580 547L605 610" stroke="#88A4BB" stroke-width="7" stroke-linecap="round"/>
+      <path d="M688 547L703 610" stroke="#88A4BB" stroke-width="7" stroke-linecap="round"/>
+      <path d="M801 547L803 610" stroke="#88A4BB" stroke-width="7" stroke-linecap="round"/>
+      <path d="M914 547L904 610" stroke="#88A4BB" stroke-width="7" stroke-linecap="round"/>
+      <path d="M1024 547L1002 610" stroke="#88A4BB" stroke-width="7" stroke-linecap="round"/>
+      <path d="M1132 547L1098 610" stroke="#88A4BB" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <path d="M371 559H1253" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity="0.42"/>
+    <path d="M359 503C373 568 414 600 472 608H431C383.399 608 344 568.601 344 520V307C344 270.747 365.911 239.619 397.209 226.112C372.195 250.703 359 283.715 359 326V503Z" fill="#FFFFFF" opacity="0.4"/>
+    <rect x="344" y="219" width="946" height="389" rx="88" stroke="#FFFFFF" stroke-width="6" opacity="0.65"/>
+  </g>
+
+  <g opacity="0.82">
+    <path d="M437 698C512 661 574 690 640 732C736 794 848 817 957 759C1019 726 1085 734 1148 778" stroke="#38C8FF" stroke-width="14" stroke-linecap="round"/>
+    <path d="M540 790C608 761 679 797 744 832C832 879 915 857 996 818C1055 789 1112 810 1165 853" stroke="#0077D9" stroke-opacity="0.42" stroke-width="12" stroke-linecap="round"/>
+    <path d="M340 867C438 824 536 855 631 896C752 949 883 935 990 884C1075 843 1163 877 1236 925" stroke="#6BD9FF" stroke-opacity="0.62" stroke-width="11" stroke-linecap="round"/>
+  </g>
+
+  <g opacity="0.88">
+    <g transform="translate(247 710)" filter="url(#tinyGlow)">
+      <path d="M0 28H56M28 0V56M8 8L48 48M48 8L8 48" stroke="#55D7FF" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="28" cy="28" r="6" fill="#E8FAFF"/>
+    </g>
+    <g transform="translate(1216 665) scale(0.78)" filter="url(#tinyGlow)">
+      <path d="M0 28H56M28 0V56M8 8L48 48M48 8L8 48" stroke="#8AE7FF" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="28" cy="28" r="6" fill="#F5FDFF"/>
+    </g>
+    <g transform="translate(1114 914) scale(0.62)" filter="url(#tinyGlow)">
+      <path d="M0 28H56M28 0V56M8 8L48 48M48 8L8 48" stroke="#6BD9FF" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="28" cy="28" r="6" fill="#F5FDFF"/>
+    </g>
+  </g>
+</svg>
